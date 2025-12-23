@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background: #e3f0ff;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  width: 100vw;
+}
+
+.dog-image {
+  max-width: 350px;
+  max-height: 350px;
+  width: 90vw;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border: 7px solid #fff;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 36px rgba(50, 115, 220, 0.08);
+  padding: 10px;
+}
+
+.breed-name {
+  margin-top: 24px;
+  font-size: 2rem;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: #274e7a;
+  background: rgba(255,255,255,0.95);
+  border-radius: 6px;
+  padding: 8px 36px;
+  box-shadow: 0 3px 12px rgba(80,120,200,0.04);
+}
+
+.arrow-controls {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 36px;
+  text-align: center;
+}
+
+.arrow-btn {
+  font-size: 2.4rem;
+  padding: 13px 34px;
+  border: none;
+  background: #3c80f5;
+  color: #fff;
+  margin: 0 17px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(70, 110, 240, 0.08);
+  transition: background 0.22s;
+}
+.arrow-btn:active {
+  background: #265cb4;
+}
+@media (max-width: 600px) {
+  .dog-image {
+    max-width: 92vw;
+    max-height: 48vh;
+  }
+  .container {
+    height: 55vh;
+  }
+}
+

@@ -1,0 +1,87 @@
+﻿Product Requirements Document (PRD)
+Product Name: Dog Breed Explorer
+Platform: Web (Single-Page Application)
+________________
+
+
+1. Overview
+The Dog Breed Explorer is a single-page educational web application that allows users to discover different dog breeds through images and names. The application presents a clean, visually appealing interface with a soft blue background and a centered dog image. Users can navigate through various dog breeds using left and right arrow controls. Each interaction dynamically updates the displayed dog image and breed name, creating an engaging learning experience.
+The application leverages the public Dog CEO API to retrieve random dog breed images in real time.
+________________
+
+
+2. Features
+Core Features
+* Dynamic Dog Display
+   * Displays a dog breed image centered on the page.
+   * Shows the name of the dog breed directly below the image.
+* Navigation Controls
+   * Left and right arrow buttons positioned at the bottom of the page.
+   * Pressing either arrow loads a new dog breed and updates both image and name.
+* Educational Interaction
+   * Each arrow press introduces a new dog breed, encouraging exploration and learning.
+* Visual Styling
+   * Soft blue background for a calm, friendly aesthetic.
+   * White border around the dog image to provide contrast and focus.
+________________
+
+
+3. Technical Requirements
+Front-End Technologies
+* HTML
+   * Semantic structure for accessibility and clarity.
+* CSS
+   * Layout and styling (centered content, background color, borders).
+   * Responsive design for different screen sizes.
+* JavaScript
+   * Handles API calls, user interactions, and DOM updates.
+API Integration
+* Dog CEO API
+   * Endpoint:
+https://dog.ceo/api/breeds/image/random
+   * Purpose:
+   * Fetches a random dog breed image on page load and on each arrow click.
+   * The breed name is parsed from the returned image URL.
+Functional Requirements
+   * Fetch a new image each time an arrow is clicked.
+   * Update the image source dynamically without reloading the page.
+   * Extract and display the correct dog breed name.
+   * Handle API errors gracefully (e.g., retry or show a fallback message).
+________________
+
+
+4. User Stories
+   * As a user, I want to see a dog image immediately when I load the page so that I am instantly engaged.
+   * As a user, I want to click arrows to view new dog breeds so that I can learn about different types of dogs.
+   * As a user, I want the dog’s name displayed clearly so I know which breed I am viewing.
+   * As a user, I want a clean and calming design so that browsing dog breeds feels enjoyable.
+   * As a user, I want the page to update smoothly without refreshing so the experience feels modern and responsive.
+________________
+
+
+5. Design Specifications
+Layout
+   * Page Background: Soft blue color covering the full viewport.
+   * Main Content Area:
+   * Centered vertically and horizontally.
+   * Dog image displayed prominently in the center.
+   * Dog breed name positioned directly below the image.
+Image Styling
+   * Fixed or responsive dimensions to maintain aspect ratio.
+   * White border surrounding the image.
+   * Slight padding between the image and border for visual clarity.
+Navigation Arrows
+   * Positioned at the bottom center of the page.
+   * Left arrow navigates backward; right arrow navigates forward (both load a new random breed).
+   * Clearly visible and accessible on desktop and mobile devices.
+Typography
+   * Clean, readable font for the breed name.
+   * Medium-to-large font size for easy recognition.
+________________
+
+
+6. Success Criteria
+   * Users can successfully view and navigate through multiple dog breeds.
+   * Images and breed names update correctly with each arrow press.
+   * API integration consistently returns valid images.
+   * The interface is visually appealing, responsive, and intuitive.
